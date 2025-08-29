@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+
+  "name": "Will Smith",
+  "description": "Turn any image and header on the browser into Will Smith",
+
+  "version": "1.0",
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Will Smith",
+    "default_icon": "will_smith_img.jpg"
+  },
+
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
